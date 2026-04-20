@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurante El Descanso – Nueva Galia, San Luis</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ NAVBAR ═══════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" data-page="home">
+        <span class="logo-main">El Descanso</span>
+        <span class="logo-sub">Restaurante</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home"    class="nav-link active" data-page="home">Inicio</a>
+        <a href="#menu"    class="nav-link" data-page="menu">Menú</a>
+        <a href="#about"   class="nav-link" data-page="about">Nosotros</a>
+        <a href="#gallery" class="nav-link" data-page="gallery">Galería</a>
+        <a href="#contact" class="nav-link" data-page="contact">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════ HOME ════════════════════════════════ -->
+  <section class="page active" id="home">
+    <div class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Nueva Galia · San Luis · Argentina</p>
+        <h1 class="hero-title">Un lugar donde<br><em>descansar y saborear</em></h1>
+        <p class="hero-desc">Cocina casera, porciones generosas y la calidez de siempre.<br>Abierto todos los días hasta las 12:30 am.</p>
+        <div class="hero-btns">
+          <a href="#menu" class="btn btn-primary" data-page="menu">Ver Menú</a>
+          <a href="#contact" class="btn btn-ghost" data-page="contact">Reservar</a>
+        </div>
+      </div>
+      <div class="hero-badge">
+        <span class="badge-stars">★ 3.6</span>
+        <span class="badge-reviews">101 reseñas</span>
+      </div>
+    </div>
+
+    <!-- Highlights -->
+    <div class="highlights">
+      <div class="highlight-card">
+        <div class="hc-icon">🍽️</div>
+        <h3>Comida Casera</h3>
+        <p>Milanesas artesanales, sándwiches y platos típicos hechos con amor.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="hc-icon">⚡</div>
+        <h3>Servicio Rápido</h3>
+        <p>Atención ágil para que disfrutes sin esperas, incluso de madrugada.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="hc-icon">💰</div>
+        <h3>Precios Accesibles</h3>
+        <p>Porciones generosas desde $10.000 hasta $20.000 por persona.</p>
+      </div>
+      <div class="highlight-card">
+        <div class="hc-icon">🕛</div>
+        <h3>Horario Amplio</h3>
+        <p>Abierto hasta las 12:30 am, porque el hambre no elige hora.</p>
+      </div>
+    </div>
+
+    <!-- Testimonial strip -->
+    <div class="testimonial-strip">
+      <div class="testimonial-track">
+        <div class="testimonial">
+          <p>"¡Las milanesas caseras estaban deliciosas! Muy recomendado."</p>
+          <span>— Christian G., Google Reviews</span>
+        </div>
+        <div class="testimonial">
+          <p>"Llegué a las 11 pm y el dueño no tuvo problema en prepararme un sándwich de pollo. Riquísimo."</p>
+          <span>— Federico M., Google Reviews</span>
+        </div>
+        <div class="testimonial">
+          <p>"Buen precio y porción generosa. Los nuevos dueños son excelentes."</p>
+          <span>— Cliente satisfecho</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════ MENU ════════════════════════════════ -->
+  <section class="page" id="menu">
+    <div class="page-hero short-hero">
+      <div class="hero-overlay"></div>
+      <div class="page-hero-content">
+        <h2 class="page-title">Nuestro Menú</h2>
+        <p>Cocina casera de la región — todo preparado al momento</p>
+      </div>
+    </div>
+
+    <div class="section-body">
+      <div class="menu-filter">
+        <button class="filter-btn active" data-cat="all">Todo</button>
+        <button class="filter-btn" data-cat="principal">Platos Principales</button>
+        <button class="filter-btn" data-cat="sandwich">Sándwiches</button>
+        <button class="filter-btn" data-cat="bebida">Bebidas</button>
+        <button class="filter-btn" data-cat="postre">Postres</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+        <!-- Principal -->
+        <div class="menu-card" data-cat="principal">
+          <div class="mc-emoji">🥩</div>
+          <div class="mc-info">
+            <h4>Milanesa Casera</h4>
+            <p>Milanesa de pollo o res apanada artesanalmente. Con papas fritas.</p>
+            <span class="mc-price">$12.000</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="principal">
+          <div class="mc-emoji">🍳</div>
+          <div class="mc-info">
+            <h4>Huevos al Plato</h4>
+            <p>Dos huevos fritos con jamón y tostadas. Desayuno o cena.</p>
+            <span class="mc-price">$8.000</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="principal">
+          <div class="mc-emoji">🍝</div>
+          <div class="mc-info">
+            <h4>Pastas del Día</h4>
+            <p>Fideos, ñoquis o ravioles con salsa casera. Consultar disponibilidad.</p>
+            <span class="mc-price">$14.000</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="principal">
+          <div class="mc-emoji">🍖</div>
+          <div class="mc-info">
+            <h4>Asado de Tira</h4>
+            <p>Corte clásico con ensalada mixta y pan. Porción generosa.</p>
+            <span class="mc-price">$18.000</span>
+          </div>
+        </div>
+        <!-- Sandwich -->
+        <div class="menu-card" data-cat="sandwich">
+          <div class="mc-emoji">🥪</div>
+          <div class="mc-info">
+            <h4>Sándwich de Pollo</h4>
+            <p>Pechuga grillada, lechuga, tomate y mayonesa casera en pan de molde.</p>
+            <span class="mc-price">$10.000</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="sandwich">
+          <div class="mc-emoji">🥖</div>
+          <div class="mc-info">
+            <h4>Lomito Completo</h4>
+            <p>Lomo fino, jamón, queso, huevo, tomate y lechuga. El clásico.</p>
+            <span class="mc-price">$15.000</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="sandwich">
+          <div class="mc-emoji">🧀</div>
+          <div class="mc-info">
+            <h4>Tostado Mixto</h4>
+            <p>Jamón y queso fundido en pan tostado. Simple y sabroso.</p>
+            <span class="mc-price">$6.000</span>
+          </div>
+        </div>
+        <!-- Bebidas -->
+        <div class="menu-card" data-cat="bebida">
+          <div class="mc-emoji">🥤</div>
+          <div class="mc-info">
+            <h4>Gaseosas</h4>
+            <p>Coca-Cola, Fanta, Sprite. Lata o botella 500ml.</p>
+            <span class="mc-price">$3.000</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="bebida">
+          <div class="mc-emoji">🍺</div>
+          <div class="mc-info">
+            <h4>Cerveza</h4>
+            <p>Quilmes lata o porrón bien fría.</p>
+            <span class="mc-price">$4.000</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="bebida">
+          <div class="mc-emoji">☕</div>
+          <div class="mc-info">
+            <h4>Café / Mate Cocido</h4>
+            <p>Bebida caliente para acompañar tu comida.</p>
+            <span class="mc-price">$2.500</span>
+          </div>
+        </div>
+        <!-- Postres -->
+        <div class="menu-card" data-cat="postre">
+          <div class="mc-emoji">🍮</div>
+          <div class="mc-info">
+            <h4>Flan Casero</h4>
+            <p>Con dulce de leche y crema. Receta de siempre.</p>
+            <span class="mc-price">$5.000</span>
+          </div>
+        </div>
+        <div class="menu-card" data-cat="postre">
+          <div class="mc-emoji">🍨</div>
+          <div class="mc-info">
+            <h4>Helado Artesanal</h4>
+            <p>Dos bochas de sabores de la temporada. Consultar opciones.</p>
+            <span class="mc-price">$4.500</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="menu-note">* Los precios pueden variar. Consultanos por el menú del día al <strong>+54 2625 40-0449</strong></p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ════════════════════════════════ -->
+  <section class="page" id="about">
+    <div class="page-hero short-hero">
+      <div class="hero-overlay"></div>
+      <div class="page-hero-content">
+        <h2 class="page-title">Nuestra Historia</h2>
+        <p>El lugar de encuentro de Nueva Galia desde siempre</p>
+      </div>
+    </div>
+
+    <div class="section-body">
+      <div class="about-grid">
+        <div class="about-text">
+          <h3 class="section-heading">Un rincón con alma</h3>
+          <p>Restaurante El Descanso es mucho más que un lugar para comer: es el punto de encuentro del pueblo de Nueva Galia, en la provincia de San Luis. Aquí los vecinos se sientan a charlar, los viajeros encuentran un plato caliente a cualquier hora, y la cocina casera es la protagonista.</p>
+          <p>Con los nuevos dueños, el local vivió una renovación en el servicio: más energía, más dedicación y la misma calidez de siempre. Cada plato sale de la cocina con el cuidado de quien cocina para su propia familia.</p>
+          <p>Somos fanáticos del buen fútbol —en especial del Rojo de Avellaneda— y creemos que una buena comida y una buena charla son el mejor plan de cualquier noche.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">101</span><span class="stat-label">Reseñas en Google</span></div>
+            <div class="stat"><span class="stat-num">★3.6</span><span class="stat-label">Puntuación</span></div>
+            <div class="stat"><span class="stat-num">12:30am</span><span class="stat-label">Horario de cierre</span></div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card-stack">
+            <div class="about-card ac1">
+              <div class="ac-icon">🏡</div>
+              <h4>Ambiente local</h4>
+              <p>Un típico bodegón de pueblo con onda genuina.</p>
+            </div>
+            <div class="about-card ac2">
+              <div class="ac-icon">👨‍🍳</div>
+              <h4>Cocina al momento</h4>
+              <p>Todo se prepara fresco, sin atajos.</p>
+            </div>
+            <div class="about-card ac3">
+              <div class="ac-icon">🤝</div>
+              <h4>Trato personalizado</h4>
+              <p>El dueño atiende con la misma dedicación de siempre.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="values-row">
+        <div class="value-item"><span>🌿</span><p>Ingredientes frescos</p></div>
+        <div class="value-item"><span>⏰</span><p>Abierto hasta tarde</p></div>
+        <div class="value-item"><span>🛵</span><p>Para llevar disponible</p></div>
+        <div class="value-item"><span>🍽️</span><p>Come aquí también</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ GALLERY ═══════════════════════════════ -->
+  <section class="page" id="gallery">
+    <div class="page-hero short-hero">
+      <div class="hero-overlay"></div>
+      <div class="page-hero-content">
+        <h2 class="page-title">Galería</h2>
+        <p>Imágenes de nuestros platos y el ambiente del local</p>
+      </div>
+    </div>
+
+    <div class="section-body">
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-item gi-large" style="background:#c8956c;">
+          <div class="gi-overlay">
+            <span>🥩</span>
+            <p>Milanesa casera con papas</p>
+          </div>
+        </div>
+        <div class="gallery-item" style="background:#d4a574;">
+          <div class="gi-overlay"><span>🥪</span><p>Sándwich de pollo</p></div>
+        </div>
+        <div class="gallery-item" style="background:#b8860b;">
+          <div class="gi-overlay"><span>🍖</span><p>Asado de tira</p></div>
+        </div>
+        <div class="gallery-item gi-tall" style="background:#8b6914;">
+          <div class="gi-overlay"><span>🏡</span><p>Salón del restaurante</p></div>
+        </div>
+        <div class="gallery-item" style="background:#cd853f;">
+          <div class="gi-overlay"><span>🍮</span><p>Flan con dulce de leche</p></div>
+        </div>
+        <div class="gallery-item" style="background:#a0522d;">
+          <div class="gi-overlay"><span>🍝</span><p>Pastas del día</p></div>
+        </div>
+        <div class="gallery-item gi-large" style="background:#deb887;">
+          <div class="gi-overlay"><span>🌆</span><p>El Descanso de noche</p></div>
+        </div>
+        <div class="gallery-item" style="background:#d2691e;">
+          <div class="gi-overlay"><span>☕</span><p>Café de la tarde</p></div>
+        </div>
+        <div class="gallery-item" style="background:#c19a6b;">
+          <div class="gi-overlay"><span>🥖</span><p>Lomito completo</p></div>
+        </div>
+      </div>
+
+      <p class="gallery-cta-text">¿Visitaste el local? Compartí tu foto en Google Maps y ayudá a otros a conocernos.</p>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════ CONTACT ═══════════════════════════════ -->
+  <section class="page" id="contact">
+    <div class="page-hero short-hero">
+      <div class="hero-overlay"></div>
+      <div class="page-hero-content">
+        <h2 class="page-title">Contacto</h2>
+        <p>Estamos en el corazón de Nueva Galia, listos para recibirte</p>
+      </div>
+    </div>
+
+    <div class="section-body">
+      <div class="contact-layout">
+
+        <!-- Info -->
+        <div class="contact-info">
+          <h3 class="section-heading">Encontranos</h3>
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Dirección</strong>
+              <p>VPWX+QJ, Nueva Galia<br>San Luis Province, Argentina</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <strong>Teléfono</strong>
+              <p><a href="tel:+542625400449">+54 2625 40-0449</a></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🕐</span>
+            <div>
+              <strong>Horario</strong>
+              <p>Abierto todos los días<br>Cierra 12:30 am</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🍽️</span>
+            <div>
+              <strong>Servicios</strong>
+              <p>Comer en el local · Para llevar</p>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a href="tel:+542625400449" class="btn btn-primary">📞 Llamar ahora</a>
+            <a href="https://wa.me/542625400449" class="btn btn-whatsapp" target="_blank" rel="noopener">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form-wrap">
+          <h3 class="section-heading">Envianos un mensaje</h3>
+          <div class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="cf-name">Tu nombre</label>
+              <input type="text" id="cf-name" placeholder="Juan García" />
+            </div>
+            <div class="form-group">
+              <label for="cf-phone">Teléfono / WhatsApp</label>
+              <input type="tel" id="cf-phone" placeholder="+54 9 ..." />
+            </div>
+            <div class="form-group">
+              <label for="cf-msg">Mensaje</label>
+              <textarea id="cf-msg" rows="4" placeholder="¿Querés reservar una mesa, consultarnos el menú del día, o simplemente saludarnos?"></textarea>
+            </div>
+            <button class="btn btn-primary btn-full" id="send-btn">Enviar por WhatsApp</button>
+            <p class="form-note">Al presionar el botón, te llevará a WhatsApp con el mensaje listo.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Map placeholder -->
+      <div class="map-section">
+        <h3 class="section-heading" style="text-align:center; margin-bottom:1.5rem;">Cómo llegar</h3>
+        <div class="map-placeholder">
+          <div class="map-pin-icon">📍</div>
+          <p><strong>Restaurante El Descanso</strong></p>
+          <p>VPWX+QJ, Nueva Galia, San Luis, Argentina</p>
+          <a href="https://maps.google.com/?q=Restaurante+El+Descanso+Nueva+Galia+San+Luis+Argentina" target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:1rem; display:inline-block;">Ver en Google Maps</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="logo-main">El Descanso</span>
+        <p>Nueva Galia · San Luis · Argentina</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home" data-page="home">Inicio</a>
+        <a href="#menu" data-page="menu">Menú</a>
+        <a href="#about" data-page="about">Nosotros</a>
+        <a href="#gallery" data-page="gallery">Galería</a>
+        <a href="#contact" data-page="contact">Contacto</a>
+      </div>
+      <div class="footer-contact">
+        <a href="tel:+542625400449">📞 +54 2625 40-0449</a>
+        <p>Abierto todos los días · Cierra 12:30 am</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Restaurante El Descanso · Nueva Galia, San Luis</p>
+    </div>
+  </footer>
+
+  <!-- ══════════ WHATSAPP FLOATING BUTTON ══════════
+       Paste this block anywhere before </body> to add the button.
+       The href uses wa.me deep-link with your number: +542625400449  -->
+  <a href="https://wa.me/542625400449?text=Hola!%20Me%20gustar%C3%ADa%20hacer%20una%20consulta."
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener"
+     aria-label="Contactar por WhatsApp">
+    <svg class="wa-icon" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="wa-tooltip">¡Chateá con nosotros!</span>
+  </a>
+  <!-- ══════════ END WHATSAPP FLOATING BUTTON ══════════ -->
+
+  <script src="script.js"></script>
+</body>
+</html>
